@@ -1,0 +1,6 @@
+{
+  "name": "Bách Khoa Thư Loài Mèo",
+  "description": "Cẩm nang toàn diện về các giống mèo phổ biến với hình ảnh, đặc điểm sinh học, tính cách và hướng dẫn chăm sóc chi tiết cho từng giống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
